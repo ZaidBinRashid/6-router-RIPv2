@@ -1,0 +1,185 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\zaidb\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = C:\Users\zaidb\Downloads\GNS3\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-8T
+        s1/0 = R4 s1/1
+        x = 488.0
+        y = -263.0
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-8T
+        s1/0 = R4 s1/2
+        x = 497.0
+        y = 194.0
+        z = 1.0
+        hx = 9.5
+        hy = -27.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\zaidb\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\zaidb\Downloads\GNS3\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-8T
+        s1/0 = R2 s1/0
+        x = -611.0
+        y = -53.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-8T
+        s1/0 = R1 s1/0
+        s1/1 = R3 s1/0
+        x = -314.0
+        y = -55.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\zaidb\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\zaidb\Downloads\GNS3\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-8T
+        s1/0 = R3 s1/1
+        s1/1 = R5 s1/0
+        s1/2 = R6 s1/0
+        x = 273.0
+        y = -52.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-8T
+        s1/0 = R2 s1/1
+        s1/1 = R4 s1/0
+        x = -4.0
+        y = -53.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    [[NOTE 1]]
+        text = "100.0.0.0/8"
+        x = -499.0
+        y = -71.5
+    [[NOTE 2]]
+        text = "200.0.0.0/24"
+        x = -166.0
+        y = -67.5
+    [[NOTE 3]]
+        text = "192.168.1.0/24"
+        x = 98.0
+        y = -69.5
+    [[NOTE 4]]
+        text = "172.16.0.0/16"
+        x = 324.0
+        y = -191.5
+    [[NOTE 5]]
+        text = "2.0.0.0/8"
+        x = -316.0
+        y = -0.5
+        color = "#ff0000"
+    [[NOTE 6]]
+        text = "3.0.0.0/8"
+        x = -2.0
+        y = -0.5
+        color = "#ff0000"
+    [[NOTE 7]]
+        text = "172.32.0.0/16"
+        x = 269.0
+        y = 68.5
+    [[NOTE 8]]
+        text = "1.0.0.0/8"
+        x = -624.0
+        y = -3.5
+        color = "#ff0000"
+    [[NOTE 9]]
+        text = "6.0.0.0/8"
+        x = 569.0
+        y = 208.5
+        color = "#ff0000"
+    [[NOTE 10]]
+        text = "4.0.0.0/8"
+        x = 361.0
+        y = -35.5
+        color = "#ff0000"
+    [[NOTE 11]]
+        text = "5.0.0.0/8"
+        x = 574.0
+        y = -249.5
+        color = "#ff0000"
+    [[NOTE 12]]
+        text = "s1/0"
+        x = -41.9338774713
+        y = 28.2990063302
+        interface = R3 s1/0
+    [[NOTE 13]]
+        text = "s1/1"
+        x = 72.9091678386
+        y = 19.3058726033
+        interface = R3 s1/1
+    [[NOTE 14]]
+        text = "s1/1"
+        x = 72.9338774713
+        y = 19.7009936698
+        interface = R2 s1/1
+    [[NOTE 15]]
+        text = "s1/0"
+        x = -38.8925976164
+        y = 26.9292755794
+        interface = R2 s1/0
+    [[NOTE 16]]
+        text = "s1/0"
+        x = 72.8925976164
+        y = 19.0707244206
+        interface = R1 s1/0
+    [[NOTE 17]]
+        text = "s1/0"
+        x = -46.652143266
+        y = -9.91155112609
+        interface = R6 s1/0
+    [[NOTE 18]]
+        text = "s1/0"
+        x = 6.35218726548
+        y = 51.8310924451
+        interface = R5 s1/0
+    [[NOTE 19]]
+        text = "s1/2"
+        x = 62.652143266
+        y = 42.9115511261
+        interface = R4 s1/2
+    [[NOTE 20]]
+        text = "s1/1"
+        x = 59.6478127345
+        y = -7.83109244507
+        interface = R4 s1/1
+    [[NOTE 21]]
+        text = "s1/0"
+        x = -42.9091678386
+        y = 27.6941273967
+        interface = R4 s1/0
